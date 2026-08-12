@@ -36,7 +36,18 @@
 ```bash
 # 仮想環境（任意）
 python -m venv .venv
-.venv\Scripts\activate   # Windows
+source .venv/bin/activate   # macOS / Linux
+# .venv\Scripts\activate    # Windows
 
-pip install -r requirements.txt  # 追加後
+pip install -r requirements.txt
+```
+
+## ベースライン
+
+```bash
+python src/baseline.py            # ロジスティック回帰
+# -> submissions/baseline_logistic.csv
+
+python src/baseline_lightgbm.py   # LightGBM
+# -> submissions/baseline_lightgbm.csv
 ```
