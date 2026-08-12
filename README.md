@@ -36,7 +36,8 @@
 ```bash
 # 仮想環境（任意）
 python -m venv .venv
-.venv\Scripts\activate   # Windows
+source .venv/bin/activate   # macOS / Linux
+# .venv\Scripts\activate    # Windows
 
-pip install -r requirements.txt  # 追加後
+pip install -r requirements.txt
 ```
