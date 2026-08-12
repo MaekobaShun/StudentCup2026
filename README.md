@@ -41,3 +41,10 @@ source .venv/bin/activate   # macOS / Linux
 
 pip install -r requirements.txt
 ```
+
+## ベースライン
+
+```bash
+python src/baseline.py
+# -> submissions/baseline_logistic.csv
+```
