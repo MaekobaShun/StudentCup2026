@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Model / experiment artifacts
+models/
+outputs/
+submissions/*
+!submissions/.gitkeep
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.pth
+wandb/
+mlruns/
+catboost_info/
+
+# Large / local-only
+*.log
+.cache/
+tmp/
+temp/
