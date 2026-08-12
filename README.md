@@ -45,6 +45,9 @@ pip install -r requirements.txt
 ## ベースライン
 
 ```bash
-python src/baseline.py
+python src/baseline.py            # ロジスティック回帰
 # -> submissions/baseline_logistic.csv
+
+python src/baseline_lightgbm.py   # LightGBM
+# -> submissions/baseline_lightgbm.csv
 ```
